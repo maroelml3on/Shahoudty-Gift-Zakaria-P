@@ -1,0 +1,62 @@
+*{box-sizing:border-box}
+:root{--pink:#e879a6;--deep:#b84f7d;--pale:#fff0f6;--ink:#704456}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"Cairo",sans-serif;background:radial-gradient(circle at 15% 15%,#ffe0ed 0,transparent 28%),radial-gradient(circle at 85% 80%,#f8d9e8 0,transparent 30%),linear-gradient(135deg,#fff8fb,#ffedf4);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:230px;height:230px;border:1px solid #f3b9d0;border-radius:50%;opacity:.35;pointer-events:none}
+body:before{top:-130px;right:-70px}body:after{bottom:-140px;left:-70px}
+.page{width:min(100% - 30px,680px);margin:27px auto 18px;text-align:center;position:relative}
+.top-note{font:600 11px "Playfair Display",serif;letter-spacing:3px;color:#c77b9c;margin:10px 0 17px}
+.top-note span{font-size:16px;margin-left:8px}
+.gift-shell{position:relative;overflow:hidden;padding:30px 28px 22px;background:rgba(255,255,255,.82);border:1px solid #f8d3e2;border-radius:30px;box-shadow:0 18px 55px rgba(181,91,130,.13);backdrop-filter:blur(8px)}
+.date-pill{display:inline-block;background:#fff0f6;color:#bb6289;border:1px solid #f7d5e3;border-radius:50px;padding:5px 17px;font-size:12px;letter-spacing:2px}
+.bouquet{height:112px;display:flex;justify-content:center;align-items:center;gap:2px;margin:3px auto 0}
+.tulip{display:inline-block;font-size:42px;filter:drop-shadow(0 5px 5px #edc2d2);animation:sway 3s ease-in-out infinite}
+.t2{font-size:35px;animation-delay:.3s}.t3{font-size:48px;animation-delay:.6s}.t4{font-size:39px;animation-delay:.9s}
+.to-line{font:600 15px "Playfair Display",serif;color:#c8799b;margin:0 0 6px;letter-spacing:.5px}
+.to-line span{color:#a9577c}
+h1{font-size:clamp(27px,6vw,38px);line-height:1.55;margin:0 0 8px;font-weight:800;color:#874d68}
+h1 em{font-style:normal;color:#d56f9b}
+.intro{font-size:14px;line-height:2;color:#9a7183;margin:0 auto 23px;max-width:390px}
+.lock-form{max-width:360px;margin:auto;text-align:right}
+.lock-form label{display:block;font-size:13px;font-weight:700;margin:0 4px 8px;color:#9d5878}
+.input-wrap{position:relative}
+.input-wrap input{width:100%;height:52px;border:1px solid #f0c6d8;border-radius:15px;background:#fffafd;padding:0 17px 0 45px;font:500 14px "Cairo";color:#704456;outline:none;transition:.2s}
+.input-wrap input:focus{border-color:#df8caf;box-shadow:0 0 0 4px #fce5ef}
+.input-wrap input::placeholder{color:#c9a7b6}
+.input-wrap span{position:absolute;left:16px;top:12px;color:#d783a7;font-size:22px}
+.lock-form button,.again{width:100%;border:0;border-radius:15px;margin-top:12px;padding:13px;background:linear-gradient(100deg,#e88eb1,#d76e9a);color:white;font:700 15px "Cairo";cursor:pointer;box-shadow:0 8px 18px #e9a9c3a1;transition:transform .2s,filter .2s}
+.lock-form button:hover,.again:hover{transform:translateY(-2px);filter:saturate(1.1)}
+.lock-form button span{margin-right:7px}
+.error{min-height:22px;margin:7px 4px 0;color:#c34d77;font-size:12px}
+.tiny-footer{border-top:1px solid #f8e1ea;margin-top:16px;padding-top:15px;font-size:11px;color:#bd8da2}
+.tiny-footer span{color:#dc7da3}
+.flower{position:absolute;color:#efb5cd;opacity:.8;font-size:35px;pointer-events:none}
+.flower-one{top:55px;right:23px;transform:rotate(-18deg)}.flower-two{top:180px;left:19px;font-size:27px}.flower-three{bottom:75px;right:17px;font-size:24px}
+.letter{margin:22px 0 0;animation:appear .7s ease both}
+.hidden{display:none!important}
+.envelope-scene{height:85px;display:flex;align-items:center;justify-content:center;perspective:500px}
+.envelope{width:105px;height:67px;position:relative;border-radius:7px;background:#f4b8cf;box-shadow:0 8px 18px #d88aa944;animation:float 2.6s ease-in-out infinite}
+.envelope:before,.envelope:after{content:"";position:absolute;bottom:0;border-style:solid}
+.envelope:before{left:0;border-width:33px 53px 0;border-color:#f8c9da transparent transparent}
+.envelope:after{right:0;border-width:33px 0 0 53px;border-color:transparent transparent transparent #efabc6}
+.envelope-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:52px solid transparent;border-right:52px solid transparent;border-top:40px solid #e995b6;transform-origin:top;animation:flap 2.5s ease-in-out infinite;z-index:2}
+.envelope-heart{position:absolute;z-index:3;top:26px;left:43px;color:#fff;font-size:23px}
+.letter-paper{padding:24px 28px;background:linear-gradient(145deg,#fffefe,#fff8fb);border:1px solid #f3c9da;border-radius:24px;box-shadow:0 15px 42px #b75c821c;text-align:right;position:relative}
+.letter-paper:before{content:"";position:absolute;inset:9px;border:1px dashed #f4d7e3;border-radius:17px;pointer-events:none}
+.letter-top{position:relative;display:flex;justify-content:space-between;color:#d17da0;font-size:12px;border-bottom:1px dashed #f0c6d7;padding-bottom:12px}
+.letter-flower{text-align:center;font-size:42px;margin:15px 0 0}
+.letter-paper p{position:relative;font-size:14px;line-height:2.15;color:#806072;margin:13px 0}
+.letter-paper .salutation{text-align:center;color:#bd6489;font-size:21px;font-weight:800;margin:2px 0 15px}
+.closing{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;border-top:1px dashed #f0c6d7;margin-top:20px;padding-top:18px;color:#bd6489}
+.closing strong{font-size:21px}.closing span{font-size:16px;color:#a85c7c}
+.music-control{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px auto 0;color:#bb7291;font-size:12px}
+.music-control button{width:36px;height:36px;border:1px solid #f0c6d8;border-radius:50%;background:#fff;color:#c66f94;font-size:17px;cursor:pointer}
+.again{display:block;width:auto;margin:15px auto 0;padding:8px 17px;font-size:12px;background:#fff0f6;color:#bb6488;box-shadow:none;border:1px solid #f3cddd}
+footer{font:11px "Playfair Display",serif;letter-spacing:1px;color:#c89bad;margin:19px 0}
+.sparkles{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#e99cba 1px,transparent 1px),radial-gradient(#f1bfd2 1px,transparent 1px);background-size:47px 47px,73px 73px;background-position:0 0,20px 31px;opacity:.22}
+@keyframes sway{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-6px)}}
+@keyframes appear{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes flap{0%,35%,100%{transform:rotateX(0)}55%,80%{transform:rotateX(145deg)}}
+@media(max-width:480px){.page{margin-top:18px}.gift-shell{padding:25px 19px 19px}.letter-paper{padding:21px 18px}.letter-paper p{font-size:13.5px}.flower-one{right:12px}.flower-two{left:10px}}
+
+.letter-paper .moved-intro{margin:18px 0 25px;padding-bottom:18px;border-bottom:1px dashed #f0c6d7}
